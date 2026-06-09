@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-5">
+    <h2 class="text-center text-white mb-4">  
+        Edit Blog Post
+    </h2>  
+
+        <div class=" card p-4">
+    
+            <form method="POST">  
+
+                <input  
+                    type="text"  
+                    name="title"  
+                    value="{{ edit.title }}"  
+                    class="form-control"  
+                    required  
+                >  
+
+                <textarea  
+                    name="content"  
+                    class="form-control mb-3" 
+                    rows="8" 
+                    required  
+                >{{ edit.content }}
+                </textarea>
+
+                <div class="d-grid gap-2">
+
+    <button
+        type="submit"
+        class="btn btn-warning">
+
+        Update Post
+
+    </button>
+
+    <a
+        href="/"
+        class="btn btn-secondary">
+
+        Back Home
+
+    </a>
+
+</div>
+
+            </form>
+
+        </div>
+
+</div>
+
+{% endblock %}

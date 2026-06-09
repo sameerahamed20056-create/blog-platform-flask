@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<body>
+
+    <div class="container">
+
+        <h1 class="text-white">Create Blog Post</h1>
+
+        <form method="POST">
+
+            <input type="text" name="title" placeholder="Enter title" required>
+
+            <textarea name="content" placeholder="Write your content here..." required></textarea>
+
+            <button type="submit"><i class="bi bi-send"></i> Publish Post</button>
+
+        </form>
+
+        <a href="/" class="back"><i class="bi bi-arrow-left"></i> Back Home</a>
+
+    </div>
+{% endblock %}

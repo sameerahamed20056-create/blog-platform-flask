@@ -1,0 +1,119 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color:white;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding-top:40px;
+}
+
+h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.create-btn{
+    display:inline-block;
+    padding:12px 22px;
+    background:#00adb5;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    margin-bottom:30px;
+    transition:0.3s;
+}
+
+.create-btn:hover{
+    background:#01949a;
+}
+
+.post{
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.post h2{
+    margin-top:0;
+    color:#222;
+}
+
+.delete-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 18px;
+    background:red;
+    color:white;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.edit-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 18px;
+    background:yellow;
+    color:black;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+form{
+    background:white;
+    color:black;
+    width:50%;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+textarea{
+    height:200px;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#00adb5;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#01949a;
+}
+
+.back{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    color:white;
+    background: #00adb5;
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-decoration:none;
+    z-index: 1000;
+}
